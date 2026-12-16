@@ -1,4 +1,6 @@
 // The Funniest 2030 Prediction in One Line — a headline from a decade out.
+// The joke: the machine remembers everything, the human still gets asked.
+// Kept wholesome and plausible, the way a real 2030 headline might read.
 import { mkdirSync, writeFileSync } from "node:fs";
 import { join } from "node:path";
 
